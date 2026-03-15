@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# virtual environment
+rag_env/
+venv/
+
+# environment variables
+.env
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
